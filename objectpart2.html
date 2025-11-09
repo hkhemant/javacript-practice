@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <script>
+        let myObject = {
+            //properyt
+            AA : "hello AA",
+            BB : 'hello from BB',
+            cc : 'hello from cc',
+            //method/function
+            myFunctionA:function(){
+                console.log(this.AA)
+            },
+
+            
+            myFunctionB:function(){
+                console.log(this.BB)
+
+            },
+            myFunctionC:()=>{
+                console.log(this.CC)
+            }
+
+                
+        };
+            myObject.myFunctionA();
+            myObject.myFunctionB();
+            myObject.myFunctionC()
+
+        
+
+
+
+        // loop1
+        let z = [{
+            name:'hemant',
+            username : 'kushwah',
+            address: 'nawalganj',
+            friends : ['a','b','c','e','f','g']
+        }]
+
+        z.forEach(element => {
+            console.log("my friends is" +element);
+        });
+
+        // LOOP2
+
+        let x = ['a','b','c','e','f','g']
+
+        x.forEach(element => {
+            console.log(element)
+        });
+
+
+        //loop 3
+
+        let teachers = ['aa','bb','cc','ee','ff','gg']
+
+        for(teacher of teachers){
+            console.log(teacher)
+
+        }
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+</body>
+</html>
